@@ -1,0 +1,13 @@
+/* ====== COLOUR THEME: black + dark blue ====== */
+:root {
+  --black: #05070d;
+  --navy-dark: #0a1128;
+  --navy: #0f1b3d;
+  --navy-light: #1a2b5c;
+  --blue: #2f6bff;
+  --cyan: #22d3ee;
+  --purple: #8b5cf6;
+  --text: #e6ebff;
+  --muted: #8fa0cc;
+}
+
