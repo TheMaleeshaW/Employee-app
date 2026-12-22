@@ -11,3 +11,9 @@
   --muted: #8fa0cc;
 }
 
+body {
+  background: linear-gradient(160deg, var(--black) 0%, var(--navy-dark) 55%, var(--navy) 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  min-height: 100vh;
+}
