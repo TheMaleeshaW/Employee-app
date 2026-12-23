@@ -57,6 +57,39 @@
 
  <!-- ============ FORM ============ -->
 
+<div class="card dark-card mb-4">
+      <div class="card-header" id="formTitle">Add New Employee</div>
+      <div class="card-body">
+        <form id="employeeForm">
+          <input type="hidden" id="employeeId">
+
+          <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label class="form-label">Full Name *</label>
+              <input type="text" id="fullName" class="form-control" maxlength="150" placeholder="e.g. Nimal Perera" required>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label">Email *</label>
+              <input type="email" id="email" class="form-control" placeholder="name@example.com" required>
+            </div>
+
+            <div class="col-12 col-md-4">
+              <label class="form-label">Phone (10 digits)</label>
+              <input type="text" id="phone" class="form-control" pattern="[0-9]{10}" maxlength="10" placeholder="0771234567">
+            </div>
+            <div class="col-12 col-md-4">
+              <label class="form-label">Gender</label>
+              <select id="gender" class="form-select">
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="col-12 col-md-4">
+              <label class="form-label">Date of Joining</label>
+              <input type="date" id="dateOfJoining" class="form-control">
+            </div>
+
 
 
 
