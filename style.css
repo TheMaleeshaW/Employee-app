@@ -17,3 +17,25 @@ body {
   color: var(--text);
   min-height: 100vh;
 }
+
+/* ====== NAVBAR ====== */
+.top-nav {
+  background: linear-gradient(90deg, var(--black), var(--navy-light));
+  border-bottom: 2px solid var(--blue);
+  box-shadow: 0 4px 20px rgba(47, 107, 255, 0.25);
+}
+
+.navbar-brand {
+  color: white;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar-brand .accent {
+  color: var(--cyan);
+}
+
+.nav-tag {
+  color: var(--muted);
+  font-size: 14px;
+}
