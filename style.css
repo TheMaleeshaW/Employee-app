@@ -213,3 +213,10 @@ footer {
   font-size: 13px;
 }
 
+/* ====== RESPONSIVE ====== */
+@media (max-width: 576px) {
+  .search-input { max-width: 100%; }
+  .nav-tag { display: none; }
+}
+
+
