@@ -113,3 +113,45 @@ body {
   color: #5d6c96;
 }
 
+
+/* ====== BUTTONS ====== */
+.btn-glow {
+  background: linear-gradient(90deg, var(--blue), var(--cyan));
+  color: white;
+  border: none;
+  font-weight: 600;
+  padding: 8px 22px;
+}
+
+.btn-glow:hover {
+  color: white;
+  box-shadow: 0 0 14px rgba(34, 211, 238, 0.6);
+}
+
+.btn-edit {
+  background: transparent;
+  border: 1px solid var(--blue);
+  color: #7aa2ff;
+}
+
+.btn-edit:hover {
+  background: var(--blue);
+  color: white;
+}
+
+.btn-del {
+  background: transparent;
+  border: 1px solid #ef4444;
+  color: #ff8080;
+}
+
+.btn-del:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-sm {
+  margin-right: 4px;
+}
+
+
