@@ -69,3 +69,22 @@ body {
 
 .stat-label { font-size: 13px; opacity: 0.85; }
 .stat-value { font-size: 26px; font-weight: 700; }
+
+/* ====== CARDS ====== */
+.dark-card {
+  background: rgba(15, 27, 61, 0.85);
+  border: 1px solid var(--navy-light);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+.dark-card .card-header {
+  background: linear-gradient(90deg, var(--navy-light), var(--navy));
+  color: white;
+  font-weight: 700;
+  font-size: 17px;
+  border-bottom: 2px solid var(--blue);
+  padding: 14px 18px;
+}
+
