@@ -88,3 +88,28 @@ body {
   padding: 14px 18px;
 }
 
+/* ====== FORM ====== */
+.form-label {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.form-control,
+.form-select {
+  background-color: var(--black);
+  border: 1px solid var(--navy-light);
+  color: var(--text);
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: var(--black);
+  color: white;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(47, 107, 255, 0.3);
+}
+
+.form-control::placeholder {
+  color: #5d6c96;
+}
+
